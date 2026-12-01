@@ -1,39 +1,39 @@
-# 🌐 Student Portfolio Website
+**# 🌐 Student Portfolio Website**
 
-A modern, responsive personal portfolio website built with **HTML, CSS, and JavaScript** to showcase my profile, technical skills, education, projects, and contact information.
+A modern, responsive personal portfolio website built with **\*\*HTML, CSS, and JavaScript\*\*** to showcase my profile, technical skills, education, projects, and contact information.
 
 The portfolio provides a central place to explore my background, review my work, and connect with me.
 
-## ✨ Features
+**## ✨ Features**
 
-- **Home Page** — A welcoming introduction and portfolio overview.
-- **About Me** — Personal introduction and background.
-- **Education** — Academic journey and educational details.
-- **Skills** — Technical skills and areas of expertise.
-- **Projects** — Project showcase with supporting media.
-- **Contact Page** — A dedicated page for getting in touch.
-- **Responsive Design** — Designed to provide a usable experience across different screen sizes.
-- **Interactive Elements** — JavaScript-powered functionality and user interactions.
-- **Visual Assets** — Profile images and additional project-related imagery.
-- **Project Demo Video** — Includes a video demonstration of the project.
+\- **\*\*Home Page\*\*** — A welcoming introduction and portfolio overview.
+\- **\*\*About Me\*\*** — Personal introduction and background.
+\- **\*\*Education\*\*** — Academic journey and educational details.
+\- **\*\*Skills\*\*** — Technical skills and areas of expertise.
+\- **\*\*Projects\*\*** — Project showcase with supporting media.
+\- **\*\*Contact Page\*\*** — A dedicated page for getting in touch.
+\- **\*\*Responsive Design\*\*** — Designed to provide a usable experience across different screen sizes.
+\- **\*\*Interactive Elements\*\*** — JavaScript-powered functionality and user interactions.
+\- **\*\*Visual Assets\*\*** — Profile images and additional project-related imagery.
+\- **\*\*Project Demo Video\*\*** — Includes a video demonstration of the project.
 
-## 🛠️ Technologies Used
+**## 🛠️ Technologies Used**
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure and content |
-| CSS3 | Styling, layout, and responsive presentation |
-| JavaScript | Interactivity and dynamic behavior |
-| Git & GitHub | Version control and project hosting |
+\| Technology | Purpose |
+\|---|---|
+\| HTML5 | Website structure and content |
+\| CSS3 | Styling, layout, and responsive presentation |
+\| JavaScript | Interactivity and dynamic behavior |
+\| Git & GitHub | Version control and project hosting |
 
-## 📂 Project Structure
+**## 📂 Project Structure**
 
-```text
+\`\`\`text
 Student-Portfolio-Javascript/
 ├── assets/
-│   ├── portrait-cinematic.jpeg
-│   ├── portrait-professional.png
-│   └── portrait-traditional.png
+│   ├── portrait-cinematic.jpeg
+│   ├── portrait-professional.png
+│   └── portrait-traditional.png
 ├── index.html
 ├── about.html
 ├── education.html
@@ -46,49 +46,50 @@ Student-Portfolio-Javascript/
 ├── soil1.jpg
 ├── soil2.jpg
 └── README.md
-```
+\`\`\`
 
-## 🚀 Getting Started
+**## 🚀 Getting Started**
 
-### 1. Clone the repository
+**### 1. Clone the repository**
 
-```bash
-git clone https://github.com/patilaaditya0005/Student-Portfolio-Javascript.git
-```
+\`\`\`bash
+git clone [https://github.com/patilaaditya0005/Student-Portfolio-Javascript.git](https://github.com/patilaaditya0005/Student-Portfolio-Javascript.git)
+\`\`\`
 
-### 2. Open the project
+**### 2. Open the project**
 
-```bash
+\`\`\`bash
 cd Student-Portfolio-Javascript
-```
+\`\`\`
 
-### 3. Run the website
+**### 3. Run the website**
 
-Open `index.html` in your web browser.
+Open \`index.html\` in your web browser.
 
-For a smoother development experience, you can also use the **Live Server** extension in Visual Studio Code.
+For a smoother development experience, you can also use the **\*\*Live Server\*\*** extension in Visual Studio Code.
 
-## 🎬 Project Demo
+**## 🎬 Project Demo**
 
-The repository includes `demo.mp4`, which contains a demonstration of the portfolio website.
+The repository includes \`demo.mp4\`, which contains a demonstration of the portfolio website.
 
-## 💡 Future Improvements
+**## 💡 Future Improvements**
 
-- Add more projects and detailed case studies.
-- Improve accessibility and performance.
-- Add further interactive portfolio elements.
-- Deploy the website using GitHub Pages.
-- Continue refining the design for mobile and desktop screens.
+\- Add more projects and detailed case studies.
+\- Improve accessibility and performance.
+\- Add further interactive portfolio elements.
+\- Deploy the website using GitHub Pages.
+\- Continue refining the design for mobile and desktop screens.
 
-## 👨‍💻 Author
+**## 👨‍💻 Author**
 
-**Aditya Patil**
+**\*\*Aditya Patil\*\***
 
-- GitHub: [@patilaaditya0005](https://github.com/patilaaditya0005)
-- Portfolio Repository: [Student-Portfolio-Javascript](https://github.com/patilaaditya0005/Student-Portfolio-Javascript)
+\- GitHub: [@patilaaditya0005]\([https://github.com/patilaaditya0005](https://github.com/patilaaditya0005))
+\- Portfolio Repository: [Student-Portfolio-Javascript]\([https://github.com/patilaaditya0005/Student-Portfolio-Javascript](https://github.com/patilaaditya0005/Student-Portfolio-Javascript))
 
----
+\---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
-*Built with HTML, CSS, JavaScript, and a passion for learning and building for the web.*
+*\*Built with HTML, CSS, JavaScript, and a passion for learning and building for the web.\**
+&#x20;    

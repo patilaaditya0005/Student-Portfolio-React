@@ -1,4 +1,3 @@
-
 import { useMemo, useState } from "react";
 import "./skills.css";
 
@@ -28,11 +27,10 @@ function Skills() {
   const [activeFilter, setActiveFilter] = useState("all");
 
   const filteredSkills = useMemo(() => {
-    return skills.filter((skill) => {
-      const matchesSearch = skill.name
-        .toLowerCase()
-        .includes(search.trim().toLowerCase());
+    const searchTerm = search.trim().toLowerCase();
 
+    return skills.filter((skill) => {
+      const matchesSearch = skill.name.toLowerCase().includes(searchTerm);
       const matchesFilter =
         activeFilter === "all" || skill.category === activeFilter;
 
@@ -48,8 +46,19 @@ function Skills() {
     (skill) => skill.category === "tools"
   );
 
+  const handleBack = () => {
+    if (window.history.length > 1) {
+      window.history.back();
+    } else {
+      window.location.href = "/";
+    }
+  };
+
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
   };
 
   const renderSkillCard = (skill, index) => (
@@ -58,12 +67,13 @@ function Skills() {
         <span className="skill-number">
           {String(index + 1).padStart(2, "0")}
         </span>
+
         <span
           className={`skill-status ${
             skill.status === "Using" ? "status-using" : ""
           }`}
         >
-          <span className="status-dot" />
+          <span className="status-dot" aria-hidden="true" />
           {skill.status}
         </span>
       </div>
@@ -76,7 +86,10 @@ function Skills() {
             ? "Programming"
             : "Tools & Technologies"}
         </span>
-        <span className="skill-arrow" aria-hidden="true">↗</span>
+
+        <span className="skill-arrow" aria-hidden="true">
+          ↗
+        </span>
       </div>
     </article>
   );
@@ -85,22 +98,36 @@ function Skills() {
     <div className="skills-page">
       <div className="skills-container">
         <header className="skills-nav">
-          <a className="skills-brand" href="/">
+          <a
+            className="skills-brand"
+            href="/"
+            aria-label="Aaditya Patil home"
+          >
             AP<span>.</span>
           </a>
 
           <nav aria-label="Main navigation">
-  <a href="/">Home</a>
-  <a href="/about">About</a>
-  <a href="/education">Education</a>
-  <a className="active" href="/skills" aria-current="page">
-    Skills
-  </a>
-  <a href="/#work">My Goals</a>
-  <a href="/#projects">Projects</a>
-  <a href="/#contact">Contact</a>
-</nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/education">Education</a>
+            <a className="active" href="/skills" aria-current="page">
+              Skills
+            </a>
+            <a href="/#work">My Goals</a>
+            <a href="/projects">Projects</a>
+            <a href="/contact">Contact</a>
+          </nav>
         </header>
+
+        <button
+          className="page-back-button"
+          type="button"
+          onClick={handleBack}
+          aria-label="Go back to previous page"
+        >
+          <span aria-hidden="true">←</span>
+          Back
+        </button>
 
         <main id="skills-main">
           <section className="skills-hero">
@@ -110,12 +137,12 @@ function Skills() {
             </p>
 
             <h1>
-              My <span>Skills</span>
+              My <span>Skills.</span>
             </h1>
 
             <p className="skills-hero-description">
-              Technologies I'm learning and using as a Computer Science student.
-              Building my foundation, one skill at a time.
+              Technologies I'm learning and using as a Computer Science
+              student. Building my foundation, one skill at a time.
             </p>
 
             <div className="skills-hero-meta">
@@ -124,20 +151,28 @@ function Skills() {
             </div>
           </section>
 
-          <section className="skills-explorer">
+          <section
+            className="skills-explorer"
+            aria-labelledby="skills-explorer-title"
+          >
             <div className="explorer-heading">
               <div>
                 <p className="skills-eyebrow">EXPLORE MY TOOLKIT</p>
-                <h2>Find a skill<span>.</span></h2>
+                <h2 id="skills-explorer-title">
+                  Find a skill<span>.</span>
+                </h2>
               </div>
 
-              <span className="result-count">
+              <span className="result-count" aria-live="polite">
                 {filteredSkills.length} / {skills.length}
               </span>
             </div>
 
             <label className="skills-search">
-              <span className="search-icon" aria-hidden="true">⌕</span>
+              <span className="search-icon" aria-hidden="true">
+                ⌕
+              </span>
+
               <input
                 type="search"
                 value={search}
@@ -145,6 +180,7 @@ function Skills() {
                 placeholder="Search Python, HTML, Git..."
                 aria-label="Search by skill name"
               />
+
               {search && (
                 <button
                   type="button"
@@ -188,11 +224,16 @@ function Skills() {
                       <p className="skills-eyebrow">01 / LANGUAGES</p>
                       <h2>Programming</h2>
                     </div>
-                    <span>{String(programmingSkills.length).padStart(2, "0")}</span>
+
+                    <span>
+                      {String(programmingSkills.length).padStart(2, "0")}
+                    </span>
                   </div>
 
                   <div className="skills-grid">
-                    {programmingSkills.map(renderSkillCard)}
+                    {programmingSkills.map((skill, index) =>
+                      renderSkillCard(skill, index)
+                    )}
                   </div>
                 </section>
               )}
@@ -202,8 +243,9 @@ function Skills() {
                   <div className="category-heading">
                     <div>
                       <p className="skills-eyebrow">02 / WORKFLOW</p>
-                      <h2>Tools & Technologies</h2>
+                      <h2>Tools &amp; Technologies</h2>
                     </div>
+
                     <span>{String(toolSkills.length).padStart(2, "0")}</span>
                   </div>
 
@@ -217,9 +259,13 @@ function Skills() {
             </div>
           ) : (
             <div className="skills-empty" role="status">
-              <span className="empty-symbol">?</span>
+              <span className="empty-symbol" aria-hidden="true">
+                ?
+              </span>
+
               <h2>No matching skills found.</h2>
               <p>Try another search or reset the filters.</p>
+
               <button
                 type="button"
                 onClick={() => {
@@ -233,10 +279,16 @@ function Skills() {
           )}
 
           <section className="skills-learning">
-            <div className="learning-symbol" aria-hidden="true">↗</div>
+            <div className="learning-symbol" aria-hidden="true">
+              ↗
+            </div>
+
             <div>
               <p className="skills-eyebrow">GROWTH MINDSET</p>
-              <h2>Always learning<span>.</span></h2>
+              <h2>
+                Always learning<span>.</span>
+              </h2>
+
               <p>
                 I'm continuously improving these skills through coursework,
                 coding practice, and personal projects. The labels describe my
@@ -246,19 +298,26 @@ function Skills() {
           </section>
 
           <div className="skills-bottom">
-            <a href="/education">← Previous: Education</a>
+            {/*<a href="/education">← Previous: Education</a>
+
             <button type="button" onClick={scrollToTop}>
               Back to top ↑
-            </button>
+            </button>*/}
+
             <a href="/">Back to Home ↑</a>
           </div>
         </main>
 
         <footer className="skills-footer">
-          <a className="skills-brand" href="/">
+          <a
+            className="skills-brand"
+            href="/"
+            aria-label="Aaditya Patil home"
+          >
             AP<span>.</span>
           </a>
-          <span>© 2026 Aaditya Patil</span>
+
+          <span>© {new Date().getFullYear()} Aaditya Patil</span>
           <span>LEARN. BUILD. IMPROVE.</span>
         </footer>
       </div>
