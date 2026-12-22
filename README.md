@@ -91,10 +91,8 @@ The repository includes \`demo.mp4\`, which contains a demonstration of the port
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
-<<<<<<< HEAD
 *\*Built with HTML, CSS, JavaScript, and a passion for learning and building for the web.\**
 &#x20;    
-=======
 A demonstration video is included in the repository at [`public/demo.mp4`](public/demo.mp4).
 
 ## 🌍 Live Website
@@ -151,4 +149,3 @@ Suggestions and feedback are always welcome. Thank you for stopping by!
 
 
 # End of Project
->>>>>>> 64db09d (Little updation)
