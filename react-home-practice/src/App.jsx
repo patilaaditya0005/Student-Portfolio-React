@@ -1,4 +1,4 @@
-{/*Little updation in code  */}
+{/*Code updation and formating*/}
 
 import { useEffect, useState } from "react";
 import "./App.css";
